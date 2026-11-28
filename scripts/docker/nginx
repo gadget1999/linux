@@ -8,7 +8,7 @@ source $CMD_PATH/lib/docker.sh
 check_env "CONTAINER_CONFIG_ROOT"
 
 CONTAINER="nginx"
-IMAGE="nginxinc/nginx-unprivileged:stable-alpine"
+IMAGE="nginx/nginx-unprivileged:stable-alpine"
 
 function parse_args() {
  APP_NAME=$1
